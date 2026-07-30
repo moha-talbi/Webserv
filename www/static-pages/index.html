@@ -1,0 +1,210 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.1">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Simple Modern Website</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body class="font-body antialiased">
+    <div class="flex min-h-screen flex-col bg-[#111]">
+      <header class="absolute top-0 right-0 left-0 z-50 bg-transparent px-4 py-5 sm:px-6 lg:px-8">
+        <div class="container mx-auto flex items-center justify-between">
+          <a class="flex items-center gap-2 text-xl font-bold text-white" href="/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu h-7 w-7 text-[#00E5FF]">
+              <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+              <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+              <path d="M15 2v2"></path>
+              <path d="M15 20v2"></path>
+              <path d="M2 15h2"></path>
+              <path d="M2 9h2"></path>
+              <path d="M20 15h2"></path>
+              <path d="M20 9h2"></path>
+              <path d="M9 2v2"></path>
+              <path d="M9 20v2"></path></svg><span class="font-headline">Webserv</span></a>
+          <nav class="hidden items-center gap-8 md:flex"><a href="#features" class="text-sm font-medium text-gray-300 transition-colors hover:text-white">Features</a><a href="#team" class="text-sm font-medium text-gray-300 transition-colors hover:text-white">Team</a><a href="#contact" class="text-sm font-medium text-gray-300 transition-colors hover:text-white">Contact</a></nav>
+        </div>
+      </header>
+      <main class="flex-1">
+        <section class="bg-grid-white/[0.05] relative py-24 md:py-40">
+          <div class="z-10 container mx-auto px-4 text-center sm:px-6 lg:px-8">
+            <div class="absolute top-1/2 left-1/2 -z-10 -translate-x-1/2 -translate-y-1/2"><div class="h-96 w-96 rounded-full bg-cyan-500/20 blur-3xl"></div></div>
+            <h1 class="font-headline text-5xl font-extrabold tracking-tighter text-white md:text-7xl">Webserv</h1>
+            <p class="mx-auto mt-6 max-w-3xl text-lg text-gray-300 md:text-xl">A lightning-fast, lightweight web server built from the ground up in C++98. Engineered with a single-threaded, non-blocking, event-driven architecture for maximum performance.</p>
+            <div class="mt-10 flex justify-center gap-4"><a target="_blank" rel="noopener noreferrer" class="ring-offset-background focus-visible:ring-ring [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#00E5FF] px-8 py-6 text-base font-bold whitespace-nowrap text-black transition-colors hover:bg-[#00E5FF]/90 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50" href="https://github.com">Get Started</a><a class="ring-offset-background focus-visible:ring-ring [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-background inline-flex h-11 items-center justify-center gap-2 rounded-full border border-gray-700 px-8 py-6 text-base font-bold whitespace-nowrap text-white transition-colors hover:bg-gray-800 hover:text-white focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50" href="#features">Learn More</a></div>
+          </div>
+        </section>
+        <section id="sponsors" class="bg-[#111] py-12">
+          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8 text-center"><h3 class="text-sm font-bold tracking-widest text-gray-500 uppercase">Trusted by the best</h3></div>
+            <div class="flex flex-wrap items-center justify-center gap-x-12 gap-y-8">
+              <div class="flex items-center gap-2 text-gray-500 transition-colors hover:text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase h-6 w-6">
+                  <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  <rect width="20" height="14" x="2" y="6" rx="2"></rect></svg><span class="text-lg font-semibold">Innovate Inc.</span>
+              </div>
+              <div class="flex items-center gap-2 text-gray-500 transition-colors hover:text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe h-6 w-6">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                  <path d="M2 12h20"></path></svg><span class="text-lg font-semibold">Quantum Leap</span>
+              </div>
+              <div class="flex items-center gap-2 text-gray-500 transition-colors hover:text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-feather h-6 w-6">
+                  <path d="M12.67 19a2 2 0 0 0 1.416-.588l6.154-6.172a6 6 0 0 0-8.49-8.49L5.586 9.914A2 2 0 0 0 5 11.328V18a1 1 0 0 0 1 1z"></path>
+                  <path d="M16 8 2 22"></path>
+                  <path d="M17.5 15H9"></path></svg><span class="text-lg font-semibold">Featherlight</span>
+              </div>
+              <div class="flex items-center gap-2 text-gray-500 transition-colors hover:text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-factory h-6 w-6">
+                  <path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path>
+                  <path d="M17 18h1"></path>
+                  <path d="M12 18h1"></path>
+                  <path d="M7 18h1"></path></svg><span class="text-lg font-semibold">Tech Works</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="features" class="bg-[#111] py-20 md:py-28">
+          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-16 text-center">
+              <h2 class="font-headline text-4xl font-extrabold tracking-tight text-white md:text-5xl">Why Webserv?</h2>
+              <p class="mx-auto mt-4 max-w-3xl text-lg text-gray-400">Discover the core principles that make our server uniquely powerful and reliable. Webserv is engineered for speed, efficiency, and scalability.</p>
+            </div>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+              <div class="text-card-foreground group rounded-2xl border-2 border-[#222] bg-[#1A1A1A] shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-[#00E5FF] hover:shadow-cyan-500/20">
+                <div class="flex flex-col space-y-1.5 p-6">
+                  <div class="flex flex-col items-center gap-4">
+                    <div class="flex flex-row bg-gray-800 p-4 transition-colors not-even:rounded-full group-hover:bg-[#00E5FF]/10">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-xml h-8 w-8 text-white">
+                        <path d="m18 16 4-4-4-4"></path>
+                        <path d="m6 8-4 4 4 4"></path>
+                        <path d="m14.5 4-5 16"></path>
+                      </svg>
+                    </div>
+                    <div class="text-center text-2xl font-bold tracking-tight text-white">Modern C++98 Core</div>
+                  </div>
+                </div>
+                <div class="p-6 pt-0"><p class="text-gray-400">Built on the solid foundation of C++98, Webserv delivers raw performance and efficiency, ensuring minimal resource overhead.</p></div>
+              </div>
+              <div class="text-card-foreground group rounded-2xl border-2 border-[#222] bg-[#1A1A1A] shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-[#00E5FF] hover:shadow-cyan-500/20">
+                <div class="flex flex-col space-y-1.5 p-6">
+                  <div class="flex flex-col items-center gap-4">
+                    <div class="rounded-full bg-gray-800 p-4 transition-colors group-hover:bg-[#00E5FF]/10">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap h-8 w-8 text-white"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+                    </div>
+                    <div class="text-center text-2xl font-bold tracking-tight text-white">Event-Driven Architecture</div>
+                  </div>
+                </div>
+                <div class="p-6 pt-0"><p class="text-gray-400">Utilizes an event loop poll to handle thousands of concurrent connections without the complexity of traditional threading models.</p></div>
+              </div>
+              <div class="text-card-foreground group rounded-2xl border-2 border-[#222] bg-[#1A1A1A] shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-[#00E5FF] hover:shadow-cyan-500/20">
+                <div class="flex flex-col space-y-1.5 p-6">
+                  <div class="flex flex-col items-center gap-4">
+                    <div class="rounded-full bg-gray-800 p-4 transition-colors group-hover:bg-[#00E5FF]/10">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu h-8 w-8 text-white">
+                        <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+                        <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+                        <path d="M15 2v2"></path>
+                        <path d="M15 20v2"></path>
+                        <path d="M2 15h2"></path>
+                        <path d="M2 9h2"></path>
+                        <path d="M20 15h2"></path>
+                        <path d="M20 9h2"></path>
+                        <path d="M9 2v2"></path>
+                        <path d="M9 20v2"></path>
+                      </svg>
+                    </div>
+                    <div class="text-center text-2xl font-bold tracking-tight text-white">Single-Threaded &amp; Non-Blocking I/O</div>
+                  </div>
+                </div>
+                <div class="p-6 pt-0"><p class="text-gray-400">A purely single-threaded design eliminates race conditions and simplifies logic, while non-blocking I/O prevents performance bottlenecks.</p></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="team" class="bg-[#111] py-20 md:py-28">
+          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-16 text-center">
+              <h2 class="font-headline text-4xl font-bold tracking-tight text-white md:text-5xl">Meet Our Team</h2>
+              <p class="mx-auto mt-4 max-w-2xl text-lg text-gray-400">The dedicated developers behind Webserv.</p>
+            </div>
+            <div class="grid grid-cols-1 gap-10 md:grid-cols-2">
+              <div class="text-card-foreground rounded-lg border border-none bg-transparent text-center shadow-none">
+                <div class="relative mx-auto mb-6 h-64 w-64">
+                  <img alt="Portrait of Mohamed Talbi" data-ai-hint="man
+		portrait" loading="lazy" decoding="async" data-nimg="fill" class="rounded-full border-4 border-gray-800" src="mtalbi.jpg" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent" sizes="256px">
+                </div>
+                <div class="flex flex-col space-y-1.5 p-0">
+                  <div class="text-2xl font-bold tracking-tight text-white">Mohamed Talbi</div>
+                  <p class="mt-1 font-semibold text-[#00E5FF]">Backend &amp; HTTP Logic</p>
+                </div>
+                <div class="mt-4 p-0">
+                  <p class="mx-auto mb-6 max-w-sm text-gray-400">Responsible for HTTP request/response parsing, routing, and overall server logic.</p>
+                  <div class="flex justify-center gap-4">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-gray-500 transition-colors hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github h-6 w-6">
+                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-gray-500 transition-colors hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin h-6 w-6">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect width="4" height="12" x="2" y="9"></rect>
+                        <circle cx="4" cy="4" r="2"></circle></svg></a>
+                  </div>
+                </div>
+              </div>
+              <div class="text-card-foreground rounded-lg border border-none bg-transparent text-center shadow-none">
+                <div class="relative mx-auto mb-6 h-64 w-64">
+                  <img alt="Portrait of Ali &amp; Oussama" data-ai-hint="man portrait" class="rounded-full border-4 border-gray-800" src="aoukouho.jpg" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent" sizes="256px">
+                </div>
+
+                <div class="flex flex-col space-y-1.5 p-0">
+                  <div class="text-2xl font-bold tracking-tight text-white">Achraf Oukouho</div>
+                  <p class="mt-1 font-semibold text-[#00E5FF]">Core Architecture, Sockets, Config &amp; CGI</p>
+                </div>
+                <div class="mt-4 p-0">
+                  <p class="mx-auto mb-6 max-w-sm text-gray-400">Architected the event loop, managed socket I/O, configuration parsing, and the Common Gateway Interface (CGI).</p>
+                  <div class="flex justify-center gap-4">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-gray-500 transition-colors hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github h-6 w-6">
+                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-gray-500 transition-colors hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin h-6 w-6">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect width="4" height="12" x="2" y="9"></rect>
+                        <circle cx="4" cy="4" r="2"></circle></svg></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer id="contact" class="border-t border-[#222] bg-[#111] py-16">
+        <div class="container mx-auto px-4 text-center text-gray-400 sm:px-6 lg:px-8">
+          <div class="mb-6 flex justify-center">
+            <a class="flex items-center gap-2 text-2xl font-bold text-white" href="/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu h-8 w-8 text-[#00E5FF]">
+                <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+                <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+                <path d="M15 2v2"></path>
+                <path d="M15 20v2"></path>
+                <path d="M2 15h2"></path>
+                <path d="M2 9h2"></path>
+                <path d="M20 15h2"></path>
+                <path d="M20 9h2"></path>
+                <path d="M9 2v2"></path>
+                <path d="M9 20v2"></path></svg><span class="font-headline">Webserv</span></a>
+          </div>
+          <p class="mx-auto mb-6 max-w-md">A high-performance C++98 web server, engineered for speed and reliability.</p>
+          <div class="mb-8 flex justify-center gap-6">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-gray-400 transition-colors hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github h-7 w-7">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path></svg><span class="sr-only">GitHub</span></a>
+          </div>
+          <p class="text-sm">
+            ©
+            <!-- -->2025<!-- -->
+            Webserv. Built with passion by students of 1337.
+          </p>
+        </div>
+      </footer>
+    </div>
+  
+
+
+</body></html>
